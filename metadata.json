@@ -1,0 +1,6 @@
+{
+  "name": "LuxVantage: Futuristic Real Estate",
+  "description": "A premium, ultra-modern real estate platform featuring cinematic property showcases, AI-inspired search, and high-end dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
